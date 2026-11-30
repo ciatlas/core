@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.7.1](https://github.com/ciatlas/core/compare/v2.7.0...v2.7.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @actions/expressions to v0.3.62 ([#77](https://github.com/ciatlas/core/issues/77)) ([40dac28](https://github.com/ciatlas/core/commit/40dac28eabd5ef822d9ac006c07fef7e35526cf3))
+
 ## [2.7.0](https://github.com/ciatlas/core/compare/v2.6.0...v2.7.0) (2026-10-30)
 
 
