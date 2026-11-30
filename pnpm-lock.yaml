@@ -177,7 +177,7 @@ importers:
     dependencies:
       '@actions/expressions':
         specifier: ^0.3.61
-        version: 0.3.61
+        version: 0.3.62
       '@actions/workflow-parser':
         specifier: ^0.3.61
         version: 0.3.61
@@ -209,8 +209,8 @@ importers:
 
 packages:
 
-  '@actions/expressions@0.3.61':
-    resolution: {integrity: sha512-Ig+tXELvTjlqxQAWBQnLNn2dPpNraLMdSnT+vDzDPmJtbNUhIAH/Z9kVT8pZ8UtJi9vUGs8hwHE8JFJmbOnLEA==}
+  '@actions/expressions@0.3.62':
+    resolution: {integrity: sha512-z3cIOc3phey4kAUZeVQaAlphewdR3UGp68wyC9KKypMGS4RYTi+jr/qxTzKGV+CI5HIb7WwJn/8yuORNyOuV2w==}
     engines: {node: '>= 20'}
 
   '@actions/workflow-parser@0.3.61':
@@ -922,11 +922,11 @@ packages:
 
 snapshots:
 
-  '@actions/expressions@0.3.61': {}
+  '@actions/expressions@0.3.62': {}
 
   '@actions/workflow-parser@0.3.61':
     dependencies:
-      '@actions/expressions': 0.3.61
+      '@actions/expressions': 0.3.62
       cronstrue: 2.59.0
       yaml: 2.9.1
 
